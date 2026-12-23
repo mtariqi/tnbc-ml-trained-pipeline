@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-ml-trained-pipeline
+# File        : src/depmap_supplemental_loader.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 DepMap Supplemental File Loaders
 ==================================

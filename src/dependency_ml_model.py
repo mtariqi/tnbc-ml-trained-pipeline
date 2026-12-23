@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-ml-trained-pipeline
+# File        : src/dependency_ml_model.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Multi-Omic Kinase Dependency Prediction (the Phase 2 "learned model" idea)
 ============================================================================
